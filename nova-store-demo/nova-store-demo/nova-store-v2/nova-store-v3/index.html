@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b10"><title>NOVA — Objects for what's next</title>
+<meta name="description" content="A considered collection of design-led essentials. Discover the NOVA edit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline"><span>COMPLIMENTARY SHIPPING ON ORDERS OVER $100</span><span>DESIGNED FOR THE EVERYDAY <b>✳</b></span></div>
+<header class="header">
+  <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <a class="logo" href="#home">NOVA<span>®</span></a>
+  <nav id="nav"><a class="selected" href="#home">Home</a><a href="#shop">Shop all</a><a href="#about">Our philosophy</a><a href="#journal">Journal</a></nav>
+  <div class="head-tools"><button id="searchBtn" aria-label="Search">⌕</button><button id="bagBtn">Bag <i id="bagNum">0</i></button></div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="kicker"><span></span> THE OBJECTS EDIT / 2026</div>
+    <h1>Make room<br>for <em>better.</em></h1>
+    <p>Considered essentials. Exceptional details. A quieter kind of statement for the spaces and moments that matter.</p>
+    <a class="button light" href="#shop">Discover the collection <b>↗</b></a>
+    <div class="hero-foot"><span>01 — 04</span><span class="rule"></span><span>CURATED WITH INTENTION</span></div>
+  </div>
+  <div class="hero-art">
+    <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1400&q=90" alt="Sculptural modern interior and design objects">
+    <div class="art-caption"><span>FORM / FUNCTION</span><b>THE NEW STANDARD</b></div>
+    <div class="art-index">N° 001</div>
+  </div>
+  <div class="vertical-note">LESS, BUT NEVER ORDINARY</div>
+</section>
+
+<div class="marquee"><div>GOOD DESIGN IS FELT <span>✳</span> EVERYDAY, ELEVATED <span>✳</span> KEEP WHAT MATTERS <span>✳</span> GOOD DESIGN IS FELT <span>✳</span> EVERYDAY, ELEVATED <span>✳</span></div></div>
+
+<section class="intro section">
+  <div class="intro-label">A MORE CONSIDERED COLLECTION</div>
+  <div><h2>Not just things.<br><em>Things that stay.</em></h2><p>We look for the pieces that earn their place: thoughtful forms, useful details and materials that feel as good as they look.</p></div>
+</section>
+
+<section class="shop section" id="shop">
+ <div class="section-head"><div><div class="kicker">THE NOVA SELECTION</div><h2>Find your <em>next.</em></h2></div><a href="#shop" class="underlink">VIEW ALL OBJECTS ↗</a></div>
+ <div class="filters" id="filters"><button class="active" data-filter="all">All objects <sup>08</sup></button><button data-filter="audio">Audio</button><button data-filter="living">Living</button><button data-filter="carry">Carry</button></div>
+ <div class="grid" id="productGrid">
+  <article class="product" data-cat="audio" data-id="p1" data-name="Studio One Headphones" data-price="149" data-img="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85" alt="Studio One headphones"><span class="tag">BESTSELLER</span><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Studio One Headphones</h3><p>Immersive audio / Graphite</p></div><b>$149</b></div></article>
+  <article class="product" data-cat="living" data-id="p2" data-name="Arc Table Light" data-price="118" data-img="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" alt="Arc table light"><span class="tag">NEW OBJECT</span><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Arc Table Light</h3><p>Ambient lighting / Warm</p></div><b>$118</b></div></article>
+  <article class="product" data-cat="carry" data-id="p3" data-name="Daily Form Tote" data-price="58" data-img="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85" alt="Daily Form tote"><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Daily Form Tote</h3><p>Everyday carry / Natural</p></div><b>$58</b></div></article>
+  <article class="product" data-cat="audio" data-id="p4" data-name="Orbit Wireless Earbuds" data-price="96" data-img="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85" alt="Orbit wireless earbuds"><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Orbit Wireless Earbuds</h3><p>Clear sound / Cloud</p></div><b>$96</b></div></article>
+  <article class="product" data-cat="living" data-id="p5" data-name="Sculpt Vessel" data-price="72" data-img="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=85" alt="Sculpt vessel"><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Sculpt Vessel</h3><p>Hand-finished / Chalk</p></div><b>$72</b></div></article>
+  <article class="product" data-cat="carry" data-id="p6" data-name="Everyday Timepiece" data-price="185" data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85" alt="Everyday timepiece"><span class="tag">LIMITED EDITION</span><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Everyday Timepiece</h3><p>Minimal design / Silver</p></div><b>$185</b></div></article>
+  <article class="product" data-cat="living" data-id="p7" data-name="Still Water Bottle" data-price="38" data-img="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85" alt="Still water bottle"><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Still Water Bottle</h3><p>Daily hydration / Mist</p></div><b>$38</b></div></article>
+  <article class="product" data-cat="audio" data-id="p8" data-name="Soundblock Speaker" data-price="112" data-img="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85"><div class="photo"><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85" alt="Soundblock speaker"><button class="add">＋ <span>QUICK ADD</span></button></div><div class="prod-meta"><div><h3>Soundblock Speaker</h3><p>Portable audio / Stone</p></div><b>$112</b></div></article>
+ </div>
+</section>
+
+<section class="feature" id="about"><div class="feature-image"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=85" alt="Quiet, thoughtfully designed interior"></div><div class="feature-copy"><div class="kicker">THE NOVA PHILOSOPHY</div><h2>Buy less.<br><em>Choose well.</em></h2><p>Our world is full of noise. We believe good objects bring a little clarity — through honest materials, useful design and details worth noticing.</p><a href="#journal" class="underlink">A NOTE ON OUR APPROACH ↗</a><span class="feature-mark">N.</span></div></section>
+
+<section class="editorial section" id="journal"><div class="editorial-title"><div class="kicker">FIELD NOTES / 001</div><h2>Make space<br>for <em>inspiration.</em></h2></div><div class="editorial-card"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1400&q=85" alt="Minimal creative workspace"><div class="editorial-overlay"><span>THE NOVA JOURNAL</span><h3>Good ideas need<br>room to happen.</h3><a href="#shop">EXPLORE THE EDIT ↗</a></div></div></section>
+
+<section class="newsletter"><div class="kicker">A LITTLE LESS NOISE. A LITTLE MORE NOVA.</div><h2>Stay in the <em>know.</em></h2><p>New objects, considered ideas and occasional notes from us.</p><form id="newsletter"><input type="email" required placeholder="Your email address"><button>JOIN THE LIST ↗</button></form><small id="newsMsg">No spam. Just the good stuff.</small></section>
+</main>
+<footer><div class="footer-main"><a class="logo" href="#home">NOVA<span>®</span></a><p>Objects for a life in motion.</p><div class="footer-links"><a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#journal">JOURNAL</a><a href="#home">INSTAGRAM</a></div></div><div class="footer-bottom"><span>© 2026 NOVA STORE — CONCEPT EXPERIENCE</span><span>DESIGNED TO MOVE YOU.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+
+<div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><div>YOUR BAG <span id="itemCount">0 ITEMS</span></div><button id="closeBag">×</button></div><div id="bagItems" class="bag-items"><p class="empty">Your next favourite thing goes here.</p></div><div class="drawer-bottom"><div><span>SUBTOTAL</span><b id="subtotal">$0.00</b></div><button class="button light" id="checkout">CONTINUE TO CHECKOUT <b>↗</b></button><small>Concept store — checkout is not connected.</small></div></aside>
+<script src="script.js"></script>
+</body></html>

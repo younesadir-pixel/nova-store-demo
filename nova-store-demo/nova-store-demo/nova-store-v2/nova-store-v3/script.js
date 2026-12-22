@@ -1,0 +1,14 @@
+const cards=[...document.querySelectorAll('.product')],bag=[];
+const drawer=document.getElementById('drawer'),shade=document.getElementById('shade');
+function showBag(){drawer.classList.add('open');shade.classList.add('open')}
+function hideBag(){drawer.classList.remove('open');shade.classList.remove('open')}
+function render(){let qty=bag.reduce((s,p)=>s+p.qty,0),sum=bag.reduce((s,p)=>s+p.qty*p.price,0);document.getElementById('bagNum').textContent=qty;document.getElementById('itemCount').textContent=`${qty} ITEM${qty===1?'':'S'}`;document.getElementById('subtotal').textContent=`$${sum.toFixed(2)}`;let host=document.getElementById('bagItems');host.innerHTML=bag.length?bag.map(p=>`<div class="bag-row"><img src="${p.img}" alt=""><div><h4>${p.name}</h4><p>$${p.price} · Qty ${p.qty}</p></div><button data-remove="${p.id}">REMOVE</button></div>`).join(''):'<p class="empty">Your next favourite thing goes here.</p>'}
+cards.forEach(c=>c.querySelector('.add').addEventListener('click',()=>{let p=bag.find(x=>x.id===c.dataset.id);if(p)p.qty++;else bag.push({id:c.dataset.id,name:c.dataset.name,price:+c.dataset.price,img:c.dataset.img,qty:1});render();showBag()}));
+document.getElementById('bagBtn').addEventListener('click',showBag);document.getElementById('closeBag').addEventListener('click',hideBag);shade.addEventListener('click',hideBag);
+document.getElementById('bagItems').addEventListener('click',e=>{let id=e.target.dataset.remove;if(!id)return;let i=bag.findIndex(x=>x.id===id);if(i>-1)bag.splice(i,1);render()});
+document.getElementById('filters').addEventListener('click',e=>{let b=e.target.closest('[data-filter]');if(!b)return;document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('active',x===b));cards.forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.cat!==b.dataset.filter)});
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('newsletter').addEventListener('submit',e=>{e.preventDefault();document.getElementById('newsMsg').textContent='Thanks for joining the NOVA preview. This demo is not connected to a mailing list.';e.target.reset()});
+document.getElementById('checkout').addEventListener('click',()=>alert('NOVA is a portfolio concept. Checkout and payments are not connected yet.'));
+document.getElementById('searchBtn').addEventListener('click',()=>{let q=prompt('Search the NOVA collection');if(q===null)return;let found=0;cards.forEach(c=>{let ok=c.dataset.name.toLowerCase().includes(q.toLowerCase());c.hidden=!ok;found+=ok?1:0});document.getElementById('shop').scrollIntoView({behavior:'smooth'});if(!found)alert('No objects found. Try another search.')});
+render();
